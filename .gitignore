@@ -1,0 +1,6 @@
+.env
+.venv/
+audit_log.json
+content_records.json
+__pycache__/
+*.pyc
